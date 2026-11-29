@@ -243,29 +243,61 @@ display:inline-block;
             background: var(--blue);
         }
 
-        .skills-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 18px;
-        }
+        /* Skills Container */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
 
-        .skill-card {
-            background: white;
-            padding: 22px 12px;
-            border-radius: 14px;
-            text-align: center;
-            font-weight: 600;
-            color: var(--teal);
-            transition: 0.3s;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
-        }
+/* Skill Category Cards */
+.skill-category {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 22px rgba(23, 107, 112, 0.08);
+    border-left: 5px solid var(--teal);
+    transition: 0.3s;
+}
 
-        .skill-card:hover {
-            background: var(--teal);
-            color: white;
-            transform: scale(1.06);
-        }
+/* Card Hover */
+.skill-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(23, 107, 112, 0.15);
+}
 
+/* Heading */
+.skill-category h3 {
+    color: var(--teal);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* Description */
+.skill-category p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+/* Skill Tags */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Individual Tags */
+.skill-list span {
+    background: #e8f4f5;
+    color: var(--teal);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
        
         /* CERTIFICATES */
 
