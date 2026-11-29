@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en" ng-app="portfolioApp">
 <head>
@@ -115,6 +114,7 @@ display:inline-block;
         #home {
             min-height: 85vh;
             display: flex;
+            flex-direction:row;
             align-items: center;
             justify-content: space-between;
             gap: 40px;
@@ -438,37 +438,37 @@ display:inline-block;
             <a href="#contact">Contact</a>
         </nav>
     </header>
+       <!-- HOME SECTION -->
+<section id="home">
 
-    <!-- HOME SECTION -->
-    <section id="home">
+    <div class="hero-content">
+        <span class="welcome">WELCOME TO MY PORTFOLIO</span>
 
-        <div class="hero-content">
-            <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+        <h1>Hello, I'm Aditi.V</h1>
 
-            <h1>Hello, I'm Aditi.V</h1>
+        <h3>BCA Data Science Student</h3>
 
-            <h3>BCA Data Science Student</h3>
+        <p>
+            I am a second-year BCA Data Science student at
+            Amrita Vishwa Vidyapeetham, Mysuru.
+            I am interested in programming, technology,
+            data analytics and cybersecurity.
+            I enjoy learning new skills and developing
+            creative projects.
+        </p>
 
-            <p>
-                I am a second-year BCA Data Science student at
-                Amrita Vishwa Vidyapeetham, Mysuru.
-                I am interested in programming, technology,
-                data analytics and cybersecurity.
-                I enjoy learning new skills and developing
-                creative projects.
-            </p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+        <a href="Aditi_CV.pdf" target="_blank" class="btn">View My CV</a>
 
-            <a href="#about" class="btn">Explore My Portfolio</a>
-<a href="Aditi_CV.pdf" download class="btn">Download My CV</a>
-        </div>
+    </div>
 
-        <div class="hero-circle">
-            <img src="profile.jpg" alt="My Profile Picture">
-        </div>
+    <div class="hero-circle">
+        <img src="profile.jpg" alt="My Profile Picture">
+    </div>
 
-    </section>
+</section>
 
-    <!-- ABOUT SECTION -->
+       <!-- ABOUT SECTION -->
     <section id="about">
 
         <div class="section-title">
